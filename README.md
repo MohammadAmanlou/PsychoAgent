@@ -139,7 +139,8 @@ A machine-readable citation is provided in `CITATION.cff`.
 
 ## License
 
-No software license has been selected on the authors' behalf in this prepared repository. Before making the repository public, choose a software license appropriate for the project (MIT or Apache-2.0 are common choices) and add it as `LICENSE`.
+The code in this repository is released under the MIT License.
+See [LICENSE](LICENSE) for details.
 
 ## Reproducibility statement
 
