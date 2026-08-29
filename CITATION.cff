@@ -27,4 +27,4 @@ identifiers:
   - type: other
     value: "arXiv:2608.07438"
     description: "arXiv preprint"
-repository-code: "https://github.com/OWNER/PsychoAgent"
+repository-code: "https://github.com/MohammadAmanlou/PsychoAgent"
