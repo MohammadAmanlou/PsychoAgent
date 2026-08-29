@@ -22,7 +22,7 @@ authors:
     given-names: Behnam
     affiliation: "Tehran Institute for Advanced Studies, Khatam University"
 version: "1.0.0"
-url: "https://github.com/OWNER/PsychoAgent"
+url: "https://github.com/MohammadAmanlou/PsychoAgent"
 identifiers:
   - type: other
     value: "arXiv:2608.07438"
