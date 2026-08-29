@@ -1,0 +1,6 @@
+criterion,krippendorff_alpha_ordinal,exact_pairwise_agreement,within_one_point_agreement
+persona_consistency,-0.0339506173,0.5925925926,1.0
+memory_grounding,0.0112160567,0.8148148148,1.0
+conflict_sensitivity,0.5962022704,0.6259259259,0.9962962963
+response_naturalness,0.0612350804,0.6,1.0
+action_appropriateness,0.2224371373,0.6444444444,1.0

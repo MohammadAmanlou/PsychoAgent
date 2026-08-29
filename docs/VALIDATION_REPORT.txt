@@ -1,0 +1,15 @@
+PsychoAgent supplementary/reproducibility package validation
+
+- Controlled-design validation: PASS (3 scenarios x 3 variants x 3 seeds = 27 planned runs)
+- Offline retrieval-shape test: PASS (20 unique memories per architecture; dual variants 10 factual + 10 affective)
+- Archived successful raw runs: 27
+- Human-evaluation clean rows: 135 (5 raters x 27 outputs)
+- Retrieval paper-level analysis rerun: PASS
+- Human raw-score analysis rerun: PASS
+- Human within-rater z-score analysis rerun: PASS
+- Manuscript-facing numerical checks: PASS
+- Supplementary Material S1 PDF: 10 pages, openable, unencrypted
+- Secret scan: no hard-coded Google API key pattern found
+
+The code-level ExperimentConfig matches the archived experiment manifest in all
+reported scalar/string settings; tuple fields serialize to JSON lists in the manifest.

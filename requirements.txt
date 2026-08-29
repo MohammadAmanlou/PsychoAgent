@@ -1,0 +1,8 @@
+# Python 3.12 was used for the archived successful run.
+google-genai==2.12.1
+numpy==2.0.2
+pandas==3.0.3
+pydantic==2.13.4
+scipy==1.18.0
+matplotlib==3.10.0
+pytest>=8,<10

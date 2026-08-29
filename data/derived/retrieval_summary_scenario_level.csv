@@ -1,0 +1,10 @@
+scenario_id,scenario_title,variant,critical_retrieval_rate,mean_retrieved_affective_salience,mean_retrieved_similarity
+family_conflict,Family Financial Conflict,full,1.0,0.898,0.6893155347380905
+family_conflict,Family Financial Conflict,semantic_affective,0.4000000000000001,0.7619999999999999,0.6996063961452249
+family_conflict,Family Financial Conflict,single_memory_rag,0.6,0.7507142857142856,0.7059684159439694
+friendship_betrayal,Friendship Betrayal,full,0.9,0.902,0.736031141741463
+friendship_betrayal,Friendship Betrayal,semantic_affective,0.5,0.7879999999999999,0.746788428248988
+friendship_betrayal,Friendship Betrayal,single_memory_rag,0.6,0.8008333333333334,0.7487930677324378
+workplace_criticism,Workplace Criticism,full,0.9,0.9049999999999999,0.7285023865681476
+workplace_criticism,Workplace Criticism,semantic_affective,0.6,0.8160000000000002,0.7418104690447351
+workplace_criticism,Workplace Criticism,single_memory_rag,0.8000000000000002,0.8253846153846154,0.7463623305228086

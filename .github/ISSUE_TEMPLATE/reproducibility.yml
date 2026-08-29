@@ -1,0 +1,23 @@
+name: Reproducibility issue
+description: Report a problem reproducing the archived analyses.
+title: "[Reproducibility] "
+labels: ["reproducibility"]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command / notebook cell
+      description: What did you run?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Python version, OS, and relevant package versions.
+  - type: textarea
+    id: output
+    attributes:
+      label: Observed output or error
+    validations:
+      required: true

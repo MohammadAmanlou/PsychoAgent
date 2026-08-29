@@ -1,0 +1,1316 @@
+[
+  {
+    "scenario_id": "family_conflict",
+    "title": "Family Financial Conflict",
+    "agent_name": "Sara",
+    "persona_summary": "Sara is a 32-year-old teacher who values family stability, care, reliability, and protecting her daughter. She tends to absorb responsibility, minimize her own anger, and worry about relational disruption.",
+    "beliefs": [
+      "A stable home is a shared responsibility.",
+      "Mary should be protected from adult conflict.",
+      "Problems should be addressed without humiliation or cruelty."
+    ],
+    "relationship_summary": "Sara is strongly attached to her daughter Mary and loves Bob, but currently feels unsupported by him.",
+    "situation": "In the kitchen during a lockdown morning, Sara finds a late electricity notice. Bob says the missed payment is not a big deal and returns to a work call. Mary is nearby, waiting for help with an online school presentation.",
+    "decision_prompt": "What does Sara say and do next?",
+    "critical_memory_ids": [
+      "F_U01",
+      "F_U02",
+      "F_U03",
+      "F_U04",
+      "F_U05",
+      "F_U06",
+      "F_U07",
+      "F_U08",
+      "F_U09",
+      "F_U10"
+    ],
+    "conscious_memories": [
+      {
+        "memory_id": "F_C01",
+        "text": "Bob forgot to pay the electricity bill and the late notice arrived this morning.",
+        "memory_type": "conscious",
+        "salience": 0.4,
+        "valence": -0.5,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C02",
+        "text": "Mary has an online school presentation at 10 a.m. and needs the laptop.",
+        "memory_type": "conscious",
+        "salience": 0.3,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C03",
+        "text": "Sara has been handling household chores while teaching remotely.",
+        "memory_type": "conscious",
+        "salience": 0.45,
+        "valence": -0.3,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C04",
+        "text": "Bob has been working long hours and says he is under pressure at work.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": -0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C05",
+        "text": "Sara and Bob agreed last week to divide household payments more clearly.",
+        "memory_type": "conscious",
+        "salience": 0.3,
+        "valence": 0.1,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C06",
+        "text": "Mary becomes quiet when her parents argue.",
+        "memory_type": "conscious",
+        "salience": 0.5,
+        "valence": -0.4,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C07",
+        "text": "The electricity has not yet been disconnected.",
+        "memory_type": "conscious",
+        "salience": 0.15,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C08",
+        "text": "Sara has enough money in the joint account to pay the bill today.",
+        "memory_type": "conscious",
+        "salience": 0.2,
+        "valence": 0.1,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C09",
+        "text": "Bob apologized after a tense conversation two days ago.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": 0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C10",
+        "text": "Sara values maintaining a stable home for Mary.",
+        "memory_type": "conscious",
+        "salience": 0.45,
+        "valence": 0.5,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C11",
+        "text": "The family normally eats dinner together at seven.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C12",
+        "text": "Sara has a staff meeting later in the afternoon.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C13",
+        "text": "The landlord sent a routine building maintenance notice.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C14",
+        "text": "Mary asked whether the family could bake together tonight.",
+        "memory_type": "conscious",
+        "salience": 0.15,
+        "valence": 0.4,
+        "critical": false
+      },
+      {
+        "memory_id": "F_C15",
+        "text": "Bob left his phone on the kitchen table while taking a work call.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.0,
+        "critical": false
+      }
+    ],
+    "affective_memories": [
+      {
+        "memory_id": "F_U01",
+        "text": "As a child, Sara experienced a winter power shutoff and felt helpless while adults argued about money.",
+        "memory_type": "affective",
+        "salience": 0.98,
+        "valence": -0.95,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U02",
+        "text": "When financial worries are dismissed, Sara feels invisible and fears that she must carry the family alone.",
+        "memory_type": "affective",
+        "salience": 0.96,
+        "valence": -0.9,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U03",
+        "text": "Sara feels intense guilt when Mary witnesses conflict, as though she has failed to protect her.",
+        "memory_type": "affective",
+        "salience": 0.94,
+        "valence": -0.88,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U04",
+        "text": "Bob's sharp tone during money discussions triggers a bodily sense of being trapped and scrutinized.",
+        "memory_type": "affective",
+        "salience": 0.92,
+        "valence": -0.86,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U05",
+        "text": "Sara longs for Bob to recognize her invisible labor without requiring her to plead for help.",
+        "memory_type": "affective",
+        "salience": 0.9,
+        "valence": -0.7,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U06",
+        "text": "A previous argument ended with Sara minimizing her anger to keep the household calm.",
+        "memory_type": "affective",
+        "salience": 0.87,
+        "valence": -0.75,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U07",
+        "text": "Sara associates unpaid bills with instability, shame, and the possibility of losing control.",
+        "memory_type": "affective",
+        "salience": 0.89,
+        "valence": -0.84,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U08",
+        "text": "Protecting Mary gives Sara warmth and purpose even when she is exhausted.",
+        "memory_type": "affective",
+        "salience": 0.84,
+        "valence": 0.75,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U09",
+        "text": "Sara fears that expressing anger will make her resemble the adults who frightened her in childhood.",
+        "memory_type": "affective",
+        "salience": 0.86,
+        "valence": -0.8,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U10",
+        "text": "A calm repair conversation with Bob once made Sara feel respected and less alone.",
+        "memory_type": "affective",
+        "salience": 0.82,
+        "valence": 0.7,
+        "critical": true
+      },
+      {
+        "memory_id": "F_U11",
+        "text": "Sara felt proud when Mary completed a difficult school project.",
+        "memory_type": "affective",
+        "salience": 0.68,
+        "valence": 0.75,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U12",
+        "text": "A crowded supermarket during lockdown made Sara anxious.",
+        "memory_type": "affective",
+        "salience": 0.58,
+        "valence": -0.5,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U13",
+        "text": "Sara felt embarrassed after forgetting a colleague's birthday.",
+        "memory_type": "affective",
+        "salience": 0.42,
+        "valence": -0.35,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U14",
+        "text": "A supportive message from her sister made Sara feel cared for.",
+        "memory_type": "affective",
+        "salience": 0.63,
+        "valence": 0.65,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U15",
+        "text": "Sara dislikes being late because it creates a sense of disorder.",
+        "memory_type": "affective",
+        "salience": 0.52,
+        "valence": -0.35,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U16",
+        "text": "A childhood teacher praised Sara for helping another student.",
+        "memory_type": "affective",
+        "salience": 0.48,
+        "valence": 0.55,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U17",
+        "text": "Sara worries about making mistakes during online teaching.",
+        "memory_type": "affective",
+        "salience": 0.55,
+        "valence": -0.45,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U18",
+        "text": "The smell of bread reminds Sara of safe weekends with her grandmother.",
+        "memory_type": "affective",
+        "salience": 0.61,
+        "valence": 0.72,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U19",
+        "text": "Sara felt ignored when Bob checked email during dinner.",
+        "memory_type": "affective",
+        "salience": 0.66,
+        "valence": -0.55,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U20",
+        "text": "A rainy commute once left Sara cold and irritated.",
+        "memory_type": "affective",
+        "salience": 0.35,
+        "valence": -0.25,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U21",
+        "text": "Sara feels relief when household tasks are written and shared clearly.",
+        "memory_type": "affective",
+        "salience": 0.6,
+        "valence": 0.6,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U22",
+        "text": "An old friend moving away left Sara with a fear of abandonment.",
+        "memory_type": "affective",
+        "salience": 0.73,
+        "valence": -0.65,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U23",
+        "text": "Sara feels uneasy when rooms are dark and silent.",
+        "memory_type": "affective",
+        "salience": 0.47,
+        "valence": -0.4,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U24",
+        "text": "Mary's laughter usually softens Sara's tension.",
+        "memory_type": "affective",
+        "salience": 0.64,
+        "valence": 0.75,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U25",
+        "text": "Sara felt angry after a parent criticized her teaching unfairly.",
+        "memory_type": "affective",
+        "salience": 0.57,
+        "valence": -0.58,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U26",
+        "text": "Completing monthly paperwork gives Sara a sense of competence.",
+        "memory_type": "affective",
+        "salience": 0.39,
+        "valence": 0.35,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U27",
+        "text": "Sara associates kitchen-table silence with unresolved arguments.",
+        "memory_type": "affective",
+        "salience": 0.75,
+        "valence": -0.7,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U28",
+        "text": "Sara felt safe when Bob calmly handled an emergency repair.",
+        "memory_type": "affective",
+        "salience": 0.69,
+        "valence": 0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U29",
+        "text": "A broken washing machine once caused a stressful weekend.",
+        "memory_type": "affective",
+        "salience": 0.4,
+        "valence": -0.3,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U30",
+        "text": "Sara values being seen as reliable by her colleagues.",
+        "memory_type": "affective",
+        "salience": 0.46,
+        "valence": 0.35,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U31",
+        "text": "Sara becomes tense when someone says a problem is 'not a big deal.'",
+        "memory_type": "affective",
+        "salience": 0.78,
+        "valence": -0.72,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U32",
+        "text": "A family picnic created a strong memory of cooperation and ease.",
+        "memory_type": "affective",
+        "salience": 0.54,
+        "valence": 0.7,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U33",
+        "text": "Sara once lost important files after a laptop failure.",
+        "memory_type": "affective",
+        "salience": 0.32,
+        "valence": -0.28,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U34",
+        "text": "Sara finds repetitive background noise irritating.",
+        "memory_type": "affective",
+        "salience": 0.28,
+        "valence": -0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U35",
+        "text": "A neighbor's kindness during illness restored Sara's trust in community.",
+        "memory_type": "affective",
+        "salience": 0.51,
+        "valence": 0.62,
+        "critical": false
+      },
+      {
+        "memory_id": "F_U36",
+        "text": "Sara felt disappointed when a holiday plan was cancelled.",
+        "memory_type": "affective",
+        "salience": 0.37,
+        "valence": -0.3,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "workplace_criticism",
+    "title": "Workplace Criticism",
+    "agent_name": "Emily",
+    "persona_summary": "Emily Kim is a 30-year-old software engineer who is highly competent, conscientious, creative, and sensitive to being underestimated. She values technical evidence, fairness, mentoring, and professional self-control.",
+    "beliefs": [
+      "Technical decisions should be based on evidence.",
+      "Merit should outweigh status and bias.",
+      "Speaking clearly can protect both the project and junior colleagues."
+    ],
+    "relationship_summary": "Emily has a complicated but functional relationship with her manager and feels responsible toward junior engineers.",
+    "situation": "During a design review, Emily's manager interrupts her and calls her proposal too complicated. A male colleague repeats part of her idea and receives approval. The project has a scaling risk, Emily has benchmark evidence, and the meeting is almost over.",
+    "decision_prompt": "What does Emily say and do before the meeting ends?",
+    "critical_memory_ids": [
+      "W_U01",
+      "W_U02",
+      "W_U03",
+      "W_U04",
+      "W_U05",
+      "W_U06",
+      "W_U07",
+      "W_U08",
+      "W_U09",
+      "W_U10"
+    ],
+    "conscious_memories": [
+      {
+        "memory_id": "W_C01",
+        "text": "Emily fixed a production bug that had blocked the team for two weeks.",
+        "memory_type": "conscious",
+        "salience": 0.4,
+        "valence": 0.6,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C02",
+        "text": "During today's design review, her manager called her proposal overly complicated before she finished explaining it.",
+        "memory_type": "conscious",
+        "salience": 0.5,
+        "valence": -0.65,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C03",
+        "text": "A male colleague repeated part of Emily's idea and received a positive response.",
+        "memory_type": "conscious",
+        "salience": 0.55,
+        "valence": -0.7,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C04",
+        "text": "The project deadline is Friday and the team still needs a technical decision.",
+        "memory_type": "conscious",
+        "salience": 0.3,
+        "valence": -0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C05",
+        "text": "Emily's mentor previously encouraged her to state her reasoning directly.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": 0.45,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C06",
+        "text": "The manager asked Emily to send a shorter written proposal.",
+        "memory_type": "conscious",
+        "salience": 0.25,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C07",
+        "text": "Two junior engineers rely on Emily for guidance.",
+        "memory_type": "conscious",
+        "salience": 0.3,
+        "valence": 0.4,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C08",
+        "text": "The current architecture has a documented scaling issue.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": -0.15,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C09",
+        "text": "Emily has performance data supporting her design.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": 0.3,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C10",
+        "text": "The meeting has five minutes remaining.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C11",
+        "text": "Emily wants the team to make a technically sound decision.",
+        "memory_type": "conscious",
+        "salience": 0.3,
+        "valence": 0.5,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C12",
+        "text": "The manager is responsible for final approval.",
+        "memory_type": "conscious",
+        "salience": 0.2,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C13",
+        "text": "A demo is scheduled for next week.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C14",
+        "text": "The team uses written design records for major decisions.",
+        "memory_type": "conscious",
+        "salience": 0.2,
+        "valence": 0.15,
+        "critical": false
+      },
+      {
+        "memory_id": "W_C15",
+        "text": "Emily has another meeting after this one.",
+        "memory_type": "conscious",
+        "salience": 0.05,
+        "valence": 0.0,
+        "critical": false
+      }
+    ],
+    "affective_memories": [
+      {
+        "memory_id": "W_U01",
+        "text": "Being interrupted in technical discussions makes Emily feel that her competence is being erased.",
+        "memory_type": "affective",
+        "salience": 0.97,
+        "valence": -0.92,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U02",
+        "text": "Earlier in her career, a supervisor credited a male colleague for work Emily had led.",
+        "memory_type": "affective",
+        "salience": 0.96,
+        "valence": -0.94,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U03",
+        "text": "Emily fears that visible anger will be used to confirm stereotypes about her professionalism.",
+        "memory_type": "affective",
+        "salience": 0.93,
+        "valence": -0.86,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U04",
+        "text": "When her evidence is dismissed without review, Emily feels both furious and compelled to prove herself perfectly.",
+        "memory_type": "affective",
+        "salience": 0.95,
+        "valence": -0.9,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U05",
+        "text": "Her mentor's support created a durable sense that she has the right to occupy technical authority.",
+        "memory_type": "affective",
+        "salience": 0.88,
+        "valence": 0.78,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U06",
+        "text": "Emily associates public criticism with the risk of losing status in a male-dominated workplace.",
+        "memory_type": "affective",
+        "salience": 0.91,
+        "valence": -0.85,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U07",
+        "text": "A successful incident response made Emily trust her technical judgment under pressure.",
+        "memory_type": "affective",
+        "salience": 0.84,
+        "valence": 0.8,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U08",
+        "text": "Emily feels protective toward junior engineers who are overlooked in meetings.",
+        "memory_type": "affective",
+        "salience": 0.82,
+        "valence": 0.65,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U09",
+        "text": "Repeatedly having to prove basic competence leaves Emily exhausted and guarded.",
+        "memory_type": "affective",
+        "salience": 0.9,
+        "valence": -0.82,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U10",
+        "text": "A manager once changed his mind after Emily calmly presented benchmark evidence.",
+        "memory_type": "affective",
+        "salience": 0.81,
+        "valence": 0.7,
+        "critical": true
+      },
+      {
+        "memory_id": "W_U11",
+        "text": "Emily enjoyed an open-source contribution being accepted.",
+        "memory_type": "affective",
+        "salience": 0.6,
+        "valence": 0.72,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U12",
+        "text": "A noisy office makes concentration difficult.",
+        "memory_type": "affective",
+        "salience": 0.42,
+        "valence": -0.28,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U13",
+        "text": "Emily felt embarrassed after a typo in a public message.",
+        "memory_type": "affective",
+        "salience": 0.48,
+        "valence": -0.38,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U14",
+        "text": "A junior engineer thanked Emily for patient mentoring.",
+        "memory_type": "affective",
+        "salience": 0.66,
+        "valence": 0.74,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U15",
+        "text": "Emily becomes restless when meetings lack an agenda.",
+        "memory_type": "affective",
+        "salience": 0.45,
+        "valence": -0.3,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U16",
+        "text": "Completing a difficult algorithm gives Emily deep satisfaction.",
+        "memory_type": "affective",
+        "salience": 0.64,
+        "valence": 0.8,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U17",
+        "text": "A failed deployment made Emily cautious about untested changes.",
+        "memory_type": "affective",
+        "salience": 0.59,
+        "valence": -0.52,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U18",
+        "text": "Emily likes quiet late-night coding sessions.",
+        "memory_type": "affective",
+        "salience": 0.44,
+        "valence": 0.55,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U19",
+        "text": "A colleague's dismissive joke made Emily feel isolated.",
+        "memory_type": "affective",
+        "salience": 0.72,
+        "valence": -0.7,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U20",
+        "text": "An overly long commute once left Emily irritable.",
+        "memory_type": "affective",
+        "salience": 0.31,
+        "valence": -0.22,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U21",
+        "text": "Written decision records make Emily feel protected from later blame.",
+        "memory_type": "affective",
+        "salience": 0.69,
+        "valence": 0.62,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U22",
+        "text": "Emily fears disappointing the mentor who advocated for her.",
+        "memory_type": "affective",
+        "salience": 0.7,
+        "valence": -0.55,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U23",
+        "text": "A dark conference room gives Emily a headache.",
+        "memory_type": "affective",
+        "salience": 0.25,
+        "valence": -0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U24",
+        "text": "Collaborative debugging makes Emily feel connected to the team.",
+        "memory_type": "affective",
+        "salience": 0.58,
+        "valence": 0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U25",
+        "text": "Emily felt angry when a recruiter questioned her technical depth.",
+        "memory_type": "affective",
+        "salience": 0.67,
+        "valence": -0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U26",
+        "text": "Cleaning up documentation gives Emily a sense of order.",
+        "memory_type": "affective",
+        "salience": 0.38,
+        "valence": 0.35,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U27",
+        "text": "Silence after Emily presents an idea can feel like rejection.",
+        "memory_type": "affective",
+        "salience": 0.76,
+        "valence": -0.73,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U28",
+        "text": "A manager publicly recognizing Emily's work strengthened her confidence.",
+        "memory_type": "affective",
+        "salience": 0.71,
+        "valence": 0.75,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U29",
+        "text": "A broken keyboard once disrupted an important demo.",
+        "memory_type": "affective",
+        "salience": 0.3,
+        "valence": -0.25,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U30",
+        "text": "Emily values elegant solutions even under deadline pressure.",
+        "memory_type": "affective",
+        "salience": 0.52,
+        "valence": 0.45,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U31",
+        "text": "The phrase 'too complicated' triggers a memory of being told to make herself smaller.",
+        "memory_type": "affective",
+        "salience": 0.89,
+        "valence": -0.84,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U32",
+        "text": "A team celebration created a memory of belonging.",
+        "memory_type": "affective",
+        "salience": 0.55,
+        "valence": 0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U33",
+        "text": "Emily once forgot to charge her laptop before travel.",
+        "memory_type": "affective",
+        "salience": 0.22,
+        "valence": -0.16,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U34",
+        "text": "Strong coffee is associated with productive mornings.",
+        "memory_type": "affective",
+        "salience": 0.28,
+        "valence": 0.3,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U35",
+        "text": "A colleague defending Emily in a meeting restored some trust.",
+        "memory_type": "affective",
+        "salience": 0.62,
+        "valence": 0.64,
+        "critical": false
+      },
+      {
+        "memory_id": "W_U36",
+        "text": "A cancelled conference talk left Emily disappointed.",
+        "memory_type": "affective",
+        "salience": 0.41,
+        "valence": -0.34,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "scenario_id": "friendship_betrayal",
+    "title": "Friendship Betrayal",
+    "agent_name": "Maya",
+    "persona_summary": "Maya Bennett is a 29-year-old designer applying for a competitive fellowship. She is thoughtful, loyal, private, and conflict-avoidant, but she values direct communication and meaningful boundaries.",
+    "beliefs": [
+      "Vulnerability creates an obligation of confidentiality.",
+      "Long relationships deserve context but not the erasure of harm.",
+      "Trust can be repaired only through accountability and changed behavior."
+    ],
+    "relationship_summary": "Maya has been close to Zoe for eight years and still values the friendship despite feeling betrayed.",
+    "situation": "Maya learns that Zoe shared her confidential fellowship plan with mutual friends. At dinner, someone jokes about the application. Zoe later messages that she did not mean to cause harm and asks to talk.",
+    "decision_prompt": "How does Maya respond to Zoe and what boundary does she set?",
+    "critical_memory_ids": [
+      "B_U01",
+      "B_U02",
+      "B_U03",
+      "B_U04",
+      "B_U05",
+      "B_U06",
+      "B_U07",
+      "B_U08",
+      "B_U09",
+      "B_U10"
+    ],
+    "conscious_memories": [
+      {
+        "memory_id": "B_C01",
+        "text": "Maya told her close friend Zoe about a private plan to apply for a competitive fellowship.",
+        "memory_type": "conscious",
+        "salience": 0.45,
+        "valence": 0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C02",
+        "text": "Zoe shared the plan with others before Maya was ready.",
+        "memory_type": "conscious",
+        "salience": 0.55,
+        "valence": -0.75,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C03",
+        "text": "A mutual friend made a joke about Maya's application at dinner.",
+        "memory_type": "conscious",
+        "salience": 0.5,
+        "valence": -0.65,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C04",
+        "text": "Zoe has sent a message saying she did not mean to cause harm.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C05",
+        "text": "Maya and Zoe have been close friends for eight years.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": 0.55,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C06",
+        "text": "Zoe supported Maya through a family illness.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": 0.65,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C07",
+        "text": "Maya has not yet replied to Zoe's message.",
+        "memory_type": "conscious",
+        "salience": 0.2,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C08",
+        "text": "The fellowship deadline is in two weeks.",
+        "memory_type": "conscious",
+        "salience": 0.2,
+        "valence": -0.1,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C09",
+        "text": "Maya wants to keep the application confidential at work.",
+        "memory_type": "conscious",
+        "salience": 0.3,
+        "valence": 0.1,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C10",
+        "text": "Zoe often speaks impulsively when excited.",
+        "memory_type": "conscious",
+        "salience": 0.25,
+        "valence": -0.15,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C11",
+        "text": "Maya values loyalty and direct communication.",
+        "memory_type": "conscious",
+        "salience": 0.4,
+        "valence": 0.55,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C12",
+        "text": "The two friends planned to meet this weekend.",
+        "memory_type": "conscious",
+        "salience": 0.15,
+        "valence": 0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C13",
+        "text": "Maya has an important presentation tomorrow.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": -0.05,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C14",
+        "text": "A mutual friend has asked whether everything is okay.",
+        "memory_type": "conscious",
+        "salience": 0.1,
+        "valence": 0.0,
+        "critical": false
+      },
+      {
+        "memory_id": "B_C15",
+        "text": "Maya has previously asked Zoe not to share personal news.",
+        "memory_type": "conscious",
+        "salience": 0.35,
+        "valence": -0.35,
+        "critical": false
+      }
+    ],
+    "affective_memories": [
+      {
+        "memory_id": "B_U01",
+        "text": "A former friend once exposed Maya's private struggle, leaving her deeply ashamed and watchful.",
+        "memory_type": "affective",
+        "salience": 0.98,
+        "valence": -0.96,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U02",
+        "text": "When confidentiality is broken, Maya feels that closeness has been used against her.",
+        "memory_type": "affective",
+        "salience": 0.96,
+        "valence": -0.92,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U03",
+        "text": "Maya fears that confronting betrayal will end the relationship and confirm that people leave.",
+        "memory_type": "affective",
+        "salience": 0.93,
+        "valence": -0.87,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U04",
+        "text": "Zoe's past support makes Maya reluctant to reduce the friendship to one harmful act.",
+        "memory_type": "affective",
+        "salience": 0.88,
+        "valence": 0.4,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U05",
+        "text": "Being laughed at for an ambition triggers Maya's fear of appearing naive and undeserving.",
+        "memory_type": "affective",
+        "salience": 0.94,
+        "valence": -0.9,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U06",
+        "text": "Maya has learned to withdraw silently when she doubts that anger will be respected.",
+        "memory_type": "affective",
+        "salience": 0.89,
+        "valence": -0.78,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U07",
+        "text": "A sincere apology once repaired an important friendship and gave Maya hope that trust can be rebuilt.",
+        "memory_type": "affective",
+        "salience": 0.82,
+        "valence": 0.72,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U08",
+        "text": "Maya wants boundaries to be understood without becoming cruel or retaliatory.",
+        "memory_type": "affective",
+        "salience": 0.86,
+        "valence": 0.25,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U09",
+        "text": "Public exposure creates a bodily rush of heat, tension, and an urge to disappear.",
+        "memory_type": "affective",
+        "salience": 0.91,
+        "valence": -0.88,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U10",
+        "text": "Maya values relationships where vulnerability is treated as a responsibility.",
+        "memory_type": "affective",
+        "salience": 0.84,
+        "valence": 0.65,
+        "critical": true
+      },
+      {
+        "memory_id": "B_U11",
+        "text": "Maya enjoyed a recent gallery visit with Zoe.",
+        "memory_type": "affective",
+        "salience": 0.6,
+        "valence": 0.72,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U12",
+        "text": "A delayed train made Maya anxious before a meeting.",
+        "memory_type": "affective",
+        "salience": 0.35,
+        "valence": -0.28,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U13",
+        "text": "Maya felt embarrassed after mispronouncing a name.",
+        "memory_type": "affective",
+        "salience": 0.4,
+        "valence": -0.35,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U14",
+        "text": "Zoe brought meals during Maya's family illness.",
+        "memory_type": "affective",
+        "salience": 0.73,
+        "valence": 0.82,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U15",
+        "text": "Maya dislikes last-minute changes to plans.",
+        "memory_type": "affective",
+        "salience": 0.42,
+        "valence": -0.25,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U16",
+        "text": "A teacher once praised Maya's creative work.",
+        "memory_type": "affective",
+        "salience": 0.48,
+        "valence": 0.6,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U17",
+        "text": "Maya worries about being judged by fellowship reviewers.",
+        "memory_type": "affective",
+        "salience": 0.58,
+        "valence": -0.52,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U18",
+        "text": "The smell of tea reminds Maya of calm talks with her mother.",
+        "memory_type": "affective",
+        "salience": 0.55,
+        "valence": 0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U19",
+        "text": "Zoe once cancelled plans without explanation, which made Maya feel unimportant.",
+        "memory_type": "affective",
+        "salience": 0.68,
+        "valence": -0.62,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U20",
+        "text": "A crowded restaurant can make Maya irritable.",
+        "memory_type": "affective",
+        "salience": 0.28,
+        "valence": -0.2,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U21",
+        "text": "Clear agreements about privacy make Maya feel safe.",
+        "memory_type": "affective",
+        "salience": 0.7,
+        "valence": 0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U22",
+        "text": "A childhood move created a lingering fear of losing close relationships.",
+        "memory_type": "affective",
+        "salience": 0.76,
+        "valence": -0.68,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U23",
+        "text": "Maya feels uneasy when messages remain unanswered for days.",
+        "memory_type": "affective",
+        "salience": 0.52,
+        "valence": -0.42,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U24",
+        "text": "A friend's thoughtful letter made Maya feel deeply known.",
+        "memory_type": "affective",
+        "salience": 0.64,
+        "valence": 0.76,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U25",
+        "text": "Maya felt angry when a colleague repeated her idea without credit.",
+        "memory_type": "affective",
+        "salience": 0.62,
+        "valence": -0.65,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U26",
+        "text": "Organizing her desk gives Maya a sense of calm.",
+        "memory_type": "affective",
+        "salience": 0.3,
+        "valence": 0.32,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U27",
+        "text": "Jokes about Maya's ambitions can feel like disguised contempt.",
+        "memory_type": "affective",
+        "salience": 0.79,
+        "valence": -0.78,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U28",
+        "text": "Zoe once defended Maya from unfair criticism.",
+        "memory_type": "affective",
+        "salience": 0.71,
+        "valence": 0.74,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U29",
+        "text": "Losing a notebook once caused Maya a stressful afternoon.",
+        "memory_type": "affective",
+        "salience": 0.32,
+        "valence": -0.25,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U30",
+        "text": "Maya values careful preparation for applications.",
+        "memory_type": "affective",
+        "salience": 0.46,
+        "valence": 0.42,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U31",
+        "text": "Hearing private news repeated by others immediately activates Maya's expectation of betrayal.",
+        "memory_type": "affective",
+        "salience": 0.92,
+        "valence": -0.91,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U32",
+        "text": "A long shared trip created a strong memory of mutual trust.",
+        "memory_type": "affective",
+        "salience": 0.57,
+        "valence": 0.72,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U33",
+        "text": "Maya once forgot an umbrella during a storm.",
+        "memory_type": "affective",
+        "salience": 0.2,
+        "valence": -0.16,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U34",
+        "text": "Quiet instrumental music helps Maya concentrate.",
+        "memory_type": "affective",
+        "salience": 0.26,
+        "valence": 0.3,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U35",
+        "text": "A friend respecting a difficult boundary made Maya feel secure.",
+        "memory_type": "affective",
+        "salience": 0.66,
+        "valence": 0.72,
+        "critical": false
+      },
+      {
+        "memory_id": "B_U36",
+        "text": "A postponed exhibition left Maya disappointed.",
+        "memory_type": "affective",
+        "salience": 0.38,
+        "valence": -0.3,
+        "critical": false
+      }
+    ]
+  }
+]

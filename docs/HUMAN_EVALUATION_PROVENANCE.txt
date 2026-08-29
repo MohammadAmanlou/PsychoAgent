@@ -1,0 +1,8 @@
+Human-evaluation provenance
+
+- Five independent raters scored 27 outputs on five 1--5 dimensions.
+- Each rater received a separately randomized order and rater-specific identifiers.
+- Architecture labels were not visible during scoring.
+- Category tags visible in the archived submitted spreadsheets were added by the author after scores were collected. They were stripped before analysis and verified against private mappings.
+- Optional comments were author-added after scoring and excluded from all analyses.
+- All 135 rows were complete; every score was an integer from 1 to 5.

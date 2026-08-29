@@ -1,0 +1,43 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Notebook / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Generated experiment outputs
+results/
+results_*/
+embedding_cache.npz
+*.log
+
+# Local RAG/vector stores from exploratory notebooks
+db/
+chroma/
+*.sqlite3
+
+# Private human-evaluation material
+*PRIVATE*
+*DO_NOT_SHARE*
+Master_Mapping*
+Rater_*_Mapping*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+name: offline-reproducibility
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python code/psychoagent_bica_experiment.py --validate-only
+      - run: python code/test_experiment.py
+      - run: pytest -q
+      - run: python analysis/run_all_analysis.py
+      - run: python analysis/validate_reported_results.py
+      - run: python scripts/secret_scan.py

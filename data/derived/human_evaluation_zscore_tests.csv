@@ -1,0 +1,25 @@
+metric,test,comparison,statistic,p_raw,p_holm
+persona_consistency_z,Friedman chi-square approximation,all,0.7058823529411664,0.7026185226629991,
+persona_consistency_z,paired Wilcoxon signed-rank,full vs semantic_affective,6.0,0.0546875,0.1640625
+persona_consistency_z,paired Wilcoxon signed-rank,full vs single_memory_rag,13.0,0.9375,0.9375
+persona_consistency_z,paired Wilcoxon signed-rank,semantic_affective vs single_memory_rag,13.0,0.30078125,0.6015625
+memory_grounding_z,Friedman chi-square approximation,all,4.384615384615372,0.11165877697151917,
+memory_grounding_z,paired Wilcoxon signed-rank,full vs semantic_affective,0.0,0.25,0.5
+memory_grounding_z,paired Wilcoxon signed-rank,full vs single_memory_rag,1.0,0.03125,0.09375
+memory_grounding_z,paired Wilcoxon signed-rank,semantic_affective vs single_memory_rag,15.0,0.7265625,0.7265625
+conflict_sensitivity_z,Friedman chi-square approximation,all,4.838709677419343,0.08897900475488478,
+conflict_sensitivity_z,paired Wilcoxon signed-rank,full vs semantic_affective,13.0,0.9375,0.9375
+conflict_sensitivity_z,paired Wilcoxon signed-rank,full vs single_memory_rag,9.0,0.25,0.5
+conflict_sensitivity_z,paired Wilcoxon signed-rank,semantic_affective vs single_memory_rag,3.5,0.046875,0.140625
+response_naturalness_z,Friedman chi-square approximation,all,5.54285714285714,0.06257255150290562,
+response_naturalness_z,paired Wilcoxon signed-rank,full vs semantic_affective,3.0,0.01953125,0.05859375
+response_naturalness_z,paired Wilcoxon signed-rank,full vs single_memory_rag,3.0,0.0390625,0.078125
+response_naturalness_z,paired Wilcoxon signed-rank,semantic_affective vs single_memory_rag,21.5,0.9296875,0.9296875
+action_appropriateness_z,Friedman chi-square approximation,all,3.266666666666657,0.19527756283568673,
+action_appropriateness_z,paired Wilcoxon signed-rank,full vs semantic_affective,3.5,0.09375,0.28125
+action_appropriateness_z,paired Wilcoxon signed-rank,full vs single_memory_rag,3.0,0.15625,0.3125
+action_appropriateness_z,paired Wilcoxon signed-rank,semantic_affective vs single_memory_rag,17.0,0.9453125,0.9453125
+overall_z,Friedman chi-square approximation,all,4.222222222222214,0.12110333239233023,
+overall_z,paired Wilcoxon signed-rank,full vs semantic_affective,4.0,0.02734375,0.08203125
+overall_z,paired Wilcoxon signed-rank,full vs single_memory_rag,4.0,0.02734375,0.08203125
+overall_z,paired Wilcoxon signed-rank,semantic_affective vs single_memory_rag,22.0,1.0,1.0

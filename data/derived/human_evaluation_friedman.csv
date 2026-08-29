@@ -1,0 +1,7 @@
+criterion,chi_square,p_value
+persona_consistency,3.0714285714,0.215301757
+memory_grounding,5.84,0.053933686
+conflict_sensitivity,4.3448275862,0.113901893
+response_naturalness,6.275862069,0.043371857
+action_appropriateness,2.24,0.3262797946
+overall,6.4117647059,0.040522965

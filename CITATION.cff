@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use PsychoAgent or this reproducibility artifact, please cite the paper."
+title: "PsychoAgent: An Affect-Sensitive Cognitive Architecture for Conflict-Aware Memory in LLM Agents"
+type: software
+authors:
+  - family-names: Amanlou
+    given-names: Mohammad
+    affiliation: "University of Tehran"
+  - family-names: Abed Azad
+    given-names: Parham
+    affiliation: "Sharif University of Technology"
+  - family-names: Davoodi
+    given-names: Farbod
+    affiliation: "Missouri University of Science and Technology"
+  - family-names: Masumi
+    given-names: Mostafa
+    affiliation: "Sharif University of Technology"
+  - family-names: Vahabie
+    given-names: Abdol-Hossein
+    affiliation: "University of Tehran"
+  - family-names: Bahrak
+    given-names: Behnam
+    affiliation: "Tehran Institute for Advanced Studies, Khatam University"
+version: "1.0.0"
+url: "https://github.com/OWNER/PsychoAgent"
+identifiers:
+  - type: other
+    value: "arXiv:2608.07438"
+    description: "arXiv preprint"
+repository-code: "https://github.com/OWNER/PsychoAgent"
