@@ -2,13 +2,13 @@
 
 Replace the placeholder below after the repository is public:
 
-`https://github.com/OWNER/PsychoAgent`
+`https://github.com/MohammadAmanlou/PsychoAgent`
 
 ## Recommended manuscript wording
 
 ```latex
 \subsubsection{Data and Code Availability}
-Code, scenarios, raw outputs, retrieval traces, de-identified ratings, and analysis scripts are publicly available at \url{https://github.com/OWNER/PsychoAgent}. Credentials and rater identities are excluded.
+Code, scenarios, raw outputs, retrieval traces, de-identified ratings, and analysis scripts are publicly available at \url{https://github.com/MohammadAmanlou/PsychoAgent}. Credentials and rater identities are excluded.
 ```
 
 This is the preferred location for the repository link. Do not put the URL in the abstract.
