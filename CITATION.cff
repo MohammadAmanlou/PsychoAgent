@@ -15,12 +15,13 @@ authors:
   - family-names: Masumi
     given-names: Mostafa
     affiliation: "Sharif University of Technology"
-  - family-names: Vahabie
-    given-names: Abdol-Hossein
-    affiliation: "University of Tehran"
   - family-names: Bahrak
     given-names: Behnam
     affiliation: "Tehran Institute for Advanced Studies, Khatam University"
+  - family-names: Vahabie
+    given-names: Abdol-Hossein
+    affiliation: "University of Tehran"
+
 version: "1.0.0"
 url: "https://github.com/MohammadAmanlou/PsychoAgent"
 identifiers:
